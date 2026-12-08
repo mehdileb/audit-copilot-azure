@@ -31,3 +31,4 @@ data/
 # OS files
 .DS_Store
 Thumbs.db/audit-copilot/
+/audit-copilot/
