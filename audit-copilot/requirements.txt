@@ -1,0 +1,5 @@
+requests
+pymupdf
+azure-storage-blob
+azure-identity
+python-dotenv
